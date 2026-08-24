@@ -1,0 +1,6 @@
+smartinfrachange/**/node_modules/
+smartinfrachange/**/target/
+smartinfrachange/**/.idea/
+smartinfrachange/**/.vscode/
+smartinfrachange/**/.env
+*.zip

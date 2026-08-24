@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: smartinfra-spring-backend
+    env: java
+    plan: free
+    buildCommand: cd spring-backend && mvn clean package -DskipTests --no-transfer-progress
+    startCommand: java -jar spring-backend/target/smartinfra-backend-1.0.0.jar
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: PORT
+        value: 4000
+      - key: CORS_ORIGIN
+        sync: false
